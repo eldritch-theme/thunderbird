@@ -1,11 +1,12 @@
 {
   "manifest_version": 2,
   "name": "Eldritch theme",
-  "version": "1.3",
+  "version": "1.4",
   "browser_specific_settings": {
     "gecko": {
       "id": "jacob.russell.reed@gmail.com",
-      "strict_min_version": "67.0"
+      "strict_min_version": "67.0",
+      "strict_max_version": "162.*"
     }
   },
   "description": "Eldritch theme",
